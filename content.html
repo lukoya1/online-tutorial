@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>content</title>
+
+        <link rel="stylesheet" href="STYLES folder/contentpage.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav>
+    <ul>
+      <!-- Left Logo -->
+      <li class="logo">
+        <img src="images/online tutors.png" alt="Logo">
+      </li>
+
+      <!-- Center Links -->
+      <div class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="content.html">Course</a></li>
+        <li><a href="content.html">Resource</a></li>
+        <li><a href="#">Contact</a></li>
+      </div>
+
+      <!-- Right Search -->
+      <li>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search...">
+          <button id="searchBtn">🔍</button>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="grid-container" id="pageContent">
+  <div class="video-box" onclick="openModal('1Rs2ND1ryYc')">
+    <img src="course-image/1Rs2ND1ryYc-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn CSS Full Tutorial</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('7j23_3OeJCI?si')">
+    <img src="course-image/7j23_3OeJCI-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Logarithmic Function Differentiation: How to Differentiate Logarithmic Functions</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('87SH2Cn0s9A?si')">
+    <img src="course-image/87SH2Cn0s9A-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn C Programming Full Course</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('_AXlEyiEJNI')">
+    <img src="course-image/_AXlEyiEJNI-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn how to Assemble Computer Hardware</div>
+  </div>
+
+   <div class="video-box" onclick="openModal('_sbq6yZ9Kt8')">
+    <img src="course-image/_sbq6yZ9Kt8-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Related Rates - Distance Problems - Application of Derivatives</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('87SH2Cn0s9A')">
+    <img src="course-image/HGTJBPNC-Gw-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn HTML & CSS Full Course</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('lfmg-EJ8gm4')">
+    <img src="course-image/lfmg-EJ8gm4-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn JavaScript Full Course</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('2MCmnr2L50o')">
+    <img src="course-image/ibf42LGUamM-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Microsoft Word Full Tutorial</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('mU6anWqZJcc?si')">
+    <img src="course-image/mU6anWqZJcc-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Html and CSS from Scratch</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('XF34-Wu6qWU')">
+    <img src="course-image/XF34-Wu6qWU-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Powerpoint Full Tutorial</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('Vj2h31kceuY')">
+    <img src="course-image/Vj2h31kceuY-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Integration by General (Power) Method</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('Vl0H-qTclOg')">
+    <img src="course-image/Vl0H-qTclOg-MQ.jpg" class="thumbnail">
+    <div class="video-title">Learn Microsoft Excel Full Tutorial</div>
+  </div>
+
+    <div class="video-box" onclick="openModal('WnMQ8HlmeXc')">
+    <img src="course-image/UML.jpg" class="thumbnail">
+    <div class="video-title">UML Diagram Full Course (Unified Modeling Language)</div>
+  </div>
+
+    <div class="video-box" onclick="openModal('8hly31xKli0')">
+    <img src="course-image/Data Structure.jpg" class="thumbnail">
+    <div class="video-title">Alogrithms and Data Structure Tutorial - Full Course</div>
+  </div>
+
+  <div class="video-box" onclick="openModal('hXSFdwIOfnE')">
+    <img src="course-image/cyber.jpg" class="thumbnail">
+    <div class="video-title">Cyber Security Full Course</div>
+  </div>
+
+    <div class="video-box" onclick="openModal('_IOZ8_cPgu8')">
+    <img src="course-image/NETWORKING.jpg" class="thumbnail">
+    <div class="video-title">Understanding the component of Networking</div>
+  </div>
+</div>
+
+
+
+<!-- Popup Modal -->
+<div id="videoModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    
+    <!-- YouTube Player -->
+    <iframe id="ytVideo" width="100%" height="400" 
+      src="" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+
+    <!-- Comment Section -->
+    <div class="comments">
+      <h3>Comments</h3>
+      <textarea placeholder="Write a comment..."></textarea>
+      <button onclick="postComment()">Post</button>
+      <div id="commentList"></div>
+    </div>
+  </div>
+</div>
+
+
+<script src="Javascript folder/script.js"></script>
+</body>
+</html>
